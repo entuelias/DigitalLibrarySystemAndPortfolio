@@ -5,6 +5,7 @@ import { SocialLinks } from "@/components/shared/SocialLinks";
 import { Menu, X } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LanguageSwitcher } from "@/components/ui/LanguageSwitcher";
+import logo from "@/assets/logo.png";
 
 export function Navbar() {
   const { t } = useTranslation();
@@ -29,7 +30,7 @@ export function Navbar() {
         >
           <Link to="/" className="relative flex items-center justify-center w-12 h-12 bg-transparent rounded-lg group-hover:bg-primary/5 transition-colors overflow-hidden">
             <img 
-              src="/src/assets/logo.png" 
+              src={logo} 
               alt="MA Logo" 
               className="w-full h-full object-contain"
               onError={(e) => {
